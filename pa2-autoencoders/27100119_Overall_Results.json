@@ -1,0 +1,64 @@
+{
+    "Task 1": {
+        "Train Loss (Last Epoch)": 0.01196746951888513,
+        "Test Loss (Last Epoch)": 0.012093388168966468,
+        "Train Loss (Minimum)": 0.01196746951888513,
+        "Test Loss (Minimum)": 0.011910176376187348
+    },
+    "Task 2": {
+        "Train Loss (Last Epoch)": 0.004426540140553241,
+        "Test Loss (Last Epoch)": 0.004362092939901013,
+        "Train Loss (Minimum)": 0.004426540140553241,
+        "Test Loss (Minimum)": 0.004362092939901013
+    },
+    "Task 3": {
+        "Train Loss (Last Epoch)": 0.2703576631891702,
+        "Test Loss (Last Epoch)": 0.2703441313550442,
+        "Train Loss (Minimum)": 0.2703576631891702,
+        "Test Loss (Minimum)": 0.2703441313550442
+    },
+    "Task 4": {
+        "Train Loss (Last Epoch)": 0.26463098445935035,
+        "Test Loss (Last Epoch)": 0.2644111389600778,
+        "Train Loss (Minimum)": 0.26463098445935035,
+        "Test Loss (Minimum)": 0.2642758715001843
+    },
+    "Task 5": {
+        "Train Loss (Last Epoch)": 0.42208766727648733,
+        "Train Accuracy (Last Epoch)": 84.956,
+        "Test Loss (Original Dataset)": 0.6483758620068997,
+        "Test Accuracy (Original Dataset)": 78.09,
+        "Test Precision (Original Dataset)": 0.7919944417794708,
+        "Test Recall (Original Dataset)": 0.7808999999999993,
+        "Test F1 Score (Original Dataset)": 0.780425433733583,
+        "Test Loss (LAERecon Dataset)": 3.7654629477971717,
+        "Test Accuracy (LAERecon Dataset)": 24.099999999999998,
+        "Test Precision (LAERecon Dataset)": 0.21539767816572816,
+        "Test Recall (LAERecon Dataset)": 0.2409999999999998,
+        "Test F1 Score (LAERecon Dataset)": 0.1723614069869133,
+        "Test Loss (CAERecon Dataset)": 1.8612068469011331,
+        "Test Accuracy (CAERecon Dataset)": 47.07,
+        "Test Precision (CAERecon Dataset)": 0.6009473993266787,
+        "Test Recall (CAERecon Dataset)": 0.47069999999999945,
+        "Test F1 Score (CAERecon Dataset)": 0.45718654535123804
+    },
+    "Task 6": {
+        "Train Loss (Last Epoch)": 0.032276494946178874,
+        "Train Accuracy (Last Epoch)": 98.99,
+        "Test Loss (Original Dataset)": 0.03089474692611875,
+        "Test Accuracy (Original Dataset)": 99.09,
+        "Test Precision (Original Dataset)": 0.990826064268917,
+        "Test Recall (Original Dataset)": 0.9907403501612366,
+        "Test F1 Score (Original Dataset)": 0.9907608251064651,
+        "Test Loss (LAEDenoise Dataset)": 0.33647485726949156,
+        "Test Accuracy (LAEDenoise Dataset)": 89.86,
+        "Test Precision (LAEDenoise Dataset)": 0.9044465556719524,
+        "Test Recall (LAEDenoise Dataset)": 0.8968860108997406,
+        "Test F1 Score (LAEDenoise Dataset)": 0.8970428350898277,
+        "Test Loss (CAEDenoise Dataset)": 0.16729344665076543,
+        "Test Accuracy (CAEDenoise Dataset)": 95.27,
+        "Test Precision (CAEDenoise Dataset)": 0.9534111779344357,
+        "Test Recall (CAEDenoise Dataset)": 0.9518734876332149,
+        "Test F1 Score (CAEDenoise Dataset)": 0.9520188737095936
+    }
+}
