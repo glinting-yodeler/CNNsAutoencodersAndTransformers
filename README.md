@@ -1,22 +1,9 @@
-# Deep Learning Labs · CS437
+# Neural Representations and Transformers
 
-Six programming assignments spanning convolutional networks, representation learning, generative models, transformers, model compression and federated learning. These are course submissions organized by topic so that each notebook can be inspected independently.
+Three CS437 Deep Learning assignments exploring how models build and use representations, from convolutional filters through autoencoder latent spaces to transformer attention.
 
-| Folder | Work covered |
-| --- | --- |
-| [`pa1-cnns/`](pa1-cnns/) | Convolution and cross-entropy from scratch; standard and bottleneck CNNs; a smaller PyTorch CNN with GradCAM; PCA analysis and initialization of convolutional filters. |
-| [`pa2-autoencoders/`](pa2-autoencoders/) | Linear/convolutional autoencoders for image reconstruction and denoising; CT segmentation with a U-Net comparison. |
-| [`pa3-gans/`](pa3-gans/) | GAN generation and latent interpolation; CycleGAN translation and ablations; DCGAN and WGAN-GP mode-collapse experiments. |
-| [`pa4-transformers/`](pa4-transformers/) | Language and vision transformer components, sparse and temperature-scaled attention, and a hybrid CNN/ViT comparison. |
-| [`pa5-diffusion/`](pa5-diffusion/) | DDPM/DDIM sampling, latent diffusion, class conditioning, and adaptive correction of latent drift. |
-| [`pa6-compression-federated/`](pa6-compression-federated/) | Pruning, knowledge distillation, FedAvg/FedProx, and a fairness-aware aggregation challenge. |
+- [`pa1-cnns/`](pa1-cnns/): implemented convolution and cross-entropy from scratch, compared standard and bottleneck CNNs, trained a compact PyTorch CNN, inspected GradCAM explanations, and studied PCA-based feature analysis and filter initialization.
+- [`pa2-autoencoders/`](pa2-autoencoders/): trained linear and convolutional autoencoders for reconstruction and denoising, then compared segmentation approaches, including a U-Net, on liver CT slices.
+- [`pa4-transformers/`](pa4-transformers/): implemented language and vision transformer components; experimented with top-k sparse attention, temperature scaling, CNN patch stems and patch-size choices.
 
-## Selected results
-
-In PA6's recorded comparison, a distilled-and-pruned ResNet-18 achieved **61.63% CIFAR-100 accuracy** with **3,375,135 nonzero parameters** and **69.9% sparsity**. The FedAvg baseline's worst-client accuracy was **77.5%**, compared with **80.0%** for the fairness-aware aggregation method in the reported experiment; its client-accuracy variance fell from **0.0055 to 0.0012**. These are assignment-specific measurements, not independent benchmark claims.
-
-## Reading and running the work
-
-Each folder contains the submitted notebooks; Python exports are included where they passed a syntax check. Notebook outputs and embedded generated images were cleared to keep Git manageable. The figures, training traces and data that appeared only as notebook outputs are therefore not reproduced in this copy. The source assignment data, model checkpoints, and several external datasets are also excluded. To rerun an assignment, follow its notebook's dataset and environment setup and supply the relevant data and packages (primarily PyTorch, NumPy and scikit-learn).
-
-The notebooks contain course prompts as well as student implementations. They are educational experiments, not a single deployable library.
+Each folder contains the submitted notebooks and any Python exports that passed syntax checks. Saved notebook outputs and generated images were removed to make the source practical to review; datasets and checkpoints are not included. Follow each notebook's dataset preparation and package setup to rerun its experiments. These are course assignments rather than a single integrated application.
